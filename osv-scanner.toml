@@ -1,0 +1,6 @@
+# Time-boxed acceptance of advisories with no fixed release. Each entry says why; review by the date.
+
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0543"
+ignoreUntil = 2027-01-31
+reason = "chrono is unmaintained (informational: no vulnerability, no affected functions). sov-cli only formats Utc::now() as RFC 3339 for record timestamps. Replace it with time or jiff before the review date."
