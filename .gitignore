@@ -9,3 +9,5 @@ __pycache__/
 *.gcode
 .agents/evidence/
 .worktrees/
+.eng-evidence/
+.agents/**/__pycache__/
